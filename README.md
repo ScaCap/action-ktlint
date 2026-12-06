@@ -69,7 +69,7 @@ needs to be used. Example:
 ktlint_code_style = android_studio
 ```
 
-More in https://pinterest.github.io/ktlint/latest/rules/code-styles/
+More in https://ktlint.github.io/ktlint/latest/rules/code-styles/
 
 ### `baseline`
 
