@@ -43,7 +43,7 @@ inputs:
   ktlint_version:
     description: Defines the ktlint version to use
     required: false
-    default: 'latest'
+    default: '2.0.0'
   name:
     description: Reviewdog report name
     required: false
