@@ -78,7 +78,7 @@ Optional. Runs checks against the baseline file provided.
 ### `ktlint_version`
 
 Optional. Defines the [ktlint](https://ktlint.github.io/) version to use.
-The default value is `latest`.
+The default value is `2.0.0`.
 
 ### `name`
 
